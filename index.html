@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buggy Todo App</title>
+  </head>
+  <body>
+    <div id="app">
+      <h1>My Tasks</h1>
+      <div class="input-group">
+        <input type="text" id="task-input" placeholder="What needs to be done?" />
+        <!-- BUG: The ID is 'ad-btn' instead of 'add-btn' -->
+        <button id="ad-btn">Add Task</button>
+      </div>
+      <ul id="task-list">
+        <!-- Tasks will be appended here -->
+      </ul>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
